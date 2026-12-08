@@ -1,4 +1,4 @@
-# Crucible. `make help` lists the targets.
+# Rime. `make help` lists the targets.
 
 PY      ?= .venv/bin/python
 CRUCIBLE = $(PY) -m crucible

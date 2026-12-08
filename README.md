@@ -2,9 +2,6 @@
 
 Rime is a task factory that attacks its own tasks before it ships them.
 
-> Rime was first built under the name Crucible. The Python package, the `crucible` command and the
-> file paths keep that name on purpose: the recorded runs, ledger keys and task packages replay byte for
-> byte only if nothing inside them changes. Only the project's name changed.
 It reads a repository at a pinned commit and writes Harbor 0.25
 feature-development tasks. For every task it then tries to break the tests:
 wrong implementations, removed requirements, mutants, fake-pass tamper
