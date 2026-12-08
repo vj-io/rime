@@ -1,6 +1,10 @@
-# Crucible
+# Rime
 
-Crucible is a task factory that attacks its own tasks before it ships them.
+Rime is a task factory that attacks its own tasks before it ships them.
+
+> Rime was first built under the name Crucible. The Python package, the `crucible` command and the
+> file paths keep that name on purpose: the recorded runs, ledger keys and task packages replay byte for
+> byte only if nothing inside them changes. Only the project's name changed.
 It reads a repository at a pinned commit and writes Harbor 0.25
 feature-development tasks. For every task it then tries to break the tests:
 wrong implementations, removed requirements, mutants, fake-pass tamper
@@ -10,14 +14,14 @@ Hackathon, Track 1.
 
 - Repository: [pallets/click](https://github.com/pallets/click) at commit
   `cf19179e8e2fd54c601378cec9e0d21bb12b6fb1` (release 8.5.1).
-- Dashboard: <https://vj-io.github.io/crucible/dashboard.html> (the same file
+- Dashboard: <https://vj-io.github.io/rime/dashboard.html> (the same file
   as [`report/index.html`](report/index.html), written by `make report`).
 - How it works, every gate, every model and tool used:
   [`TECHNICAL.md`](TECHNICAL.md).
-- Demo video: <https://vj-io.github.io/crucible/> (the dashboard is published
+- Demo video: <https://vj-io.github.io/rime/> (the dashboard is published
   there too).
 
-[![ci](https://github.com/vj-io/crucible/actions/workflows/ci.yml/badge.svg)](https://github.com/vj-io/crucible/actions/workflows/ci.yml)
+[![ci](https://github.com/vj-io/rime/actions/workflows/ci.yml/badge.svg)](https://github.com/vj-io/rime/actions/workflows/ci.yml)
 The pipeline's own unit tests are in `tests_crucible/`. CI
 ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs ruff, checks
 that every number block below matches `evidence/`, and runs the tests, with
@@ -145,10 +149,10 @@ declares the failure, and `make verify` checks that the declaration matches:
 
 Two ways to try it without installing anything:
 
-- **In the browser:** https://vj-io.github.io/crucible/try.html grades a
+- **In the browser:** https://vj-io.github.io/rime/try.html grades a
   solution to any of the six click tasks live, with the task's hidden tests
   and click's regression suite running in WebAssembly.
-- **In a cloud machine:** [Open in GitHub Codespaces](https://codespaces.new/vj-io/crucible?quickstart=1)
+- **In a cloud machine:** [Open in GitHub Codespaces](https://codespaces.new/vj-io/rime?quickstart=1)
   builds this repository with Docker and Harbor (`.devcontainer/`); setup runs
   `make setup`. Then, for example, the official Harbor runs on one task (a few
   minutes each):
@@ -300,7 +304,7 @@ is empty in every certificate. Run summary: `evidence/summary.json`
 ### Accuracy & Validation (25%)
 
 The kit's reward is the share of fail-to-pass tests that pass, zero if any
-regression test fails. Crucible checks that the tests reject wrong code, not
+regression test fails. Rime checks that the tests reject wrong code, not
 only that they accept right code. Per task, the certificate holds results for
 every gate (G0 to G18, plus P0, the nop check of the pre-gate): fail-to-pass, regression and
 determinism; ablation of each requirement; mutation score; breaker wrong

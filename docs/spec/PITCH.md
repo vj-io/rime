@@ -15,9 +15,9 @@ claim out if you have no evidence file for it.
 
 ## Slide 2: Brief about the idea
 
-**Crucible: a task factory that attacks its own tasks before it ships them.**
+**Rime: a task factory that attacks its own tasks before it ships them.**
 
-Crucible reads a repository at a pinned commit and produces Harbor 0.25
+Rime reads a repository at a pinned commit and produces Harbor 0.25
 feature-development tasks: an instruction, a reference patch and hidden
 tests. Before a task ships, the factory tries to break it. It writes wrong
 implementations, removes one requirement at a time, mutates the solution,
@@ -33,7 +33,7 @@ manual edits.
 **How it differs.** Most generators stop at the standard check: tests fail
 before the solution and pass after it. That shows a task is possible. It
 does not show the tests reject wrong code, or that the instruction is
-sufficient. Crucible measures both.
+sufficient. Rime measures both.
 
 **How it solves the problem.** Five questions, each answered by a gate and
 recorded per task:

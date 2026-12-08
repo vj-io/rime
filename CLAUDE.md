@@ -1,6 +1,6 @@
 # Instructions for the coding agent
 
-You are building Crucible, a coding-task factory, from the specification in
+You are building Rime, a coding-task factory, from the specification in
 this repository. Read `docs/spec/GOAL.md`, `docs/OFFICIAL_REQUIREMENTS.md` and
 `docs/IMPLEMENTATION_PLAN.md` before writing code. Build in the order the
 plan gives, and run each phase's acceptance test before starting the next.

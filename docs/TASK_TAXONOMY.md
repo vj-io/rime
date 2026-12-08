@@ -5,7 +5,7 @@ differ in behaviour, rules, or interactions; simple rewording or renaming
 does not constitute variation." The speaker's example: two sale banners
 that differ in text and colour are not meaningful variation.
 
-Crucible does not hope for variety. It plans it, then measures it.
+Rime does not hope for variety. It plans it, then measures it.
 
 ## The design space
 

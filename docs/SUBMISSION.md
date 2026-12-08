@@ -20,7 +20,7 @@ Coding Task Factory
 ## Prototype Brief
 
 ```
-Crucible is a coding-task factory that attacks its own tasks before shipping them. From pallets/click 8.5.1 (cf19179e) it plans 8 features, has an agent write each as a Harbor 0.25 task (instruction, reference patch, hidden tagged tests) and validates it. Beyond the required matrix (nop 0.0, oracle 1.0, 3 runs each), each task faces requirement ablation, AST mutation testing, a breaker's wrong implementations, tamper probes, a cross-task check and a blind solver that sees only the instruction. Result: 6 certified tasks across 6 subsystems and 3 change kinds; the final tests reject all 350 wrong patches; mutation score 1.00; 0 manual edits; 2 rejections logged with gate and reason. Measured difficulty: Haiku and Sonnet each solve 17 of 18 blind attempts (all six easy). The same gates certify 6 jsoncpp (C++) and 4 zod (TypeScript) tasks. Click verification passes with Docker only (54/54 tamper probes blocked); all six packages replay identically from the ledger with no model. Zod replay/verify pending.
+Rime is a coding-task factory that attacks its own tasks before shipping them. From pallets/click 8.5.1 (cf19179e) it plans 8 features, has an agent write each as a Harbor 0.25 task (instruction, reference patch, hidden tagged tests) and validates it. Beyond the required matrix (nop 0.0, oracle 1.0, 3 runs each), each task faces requirement ablation, AST mutation testing, a breaker's wrong implementations, tamper probes, a cross-task check and a blind solver that sees only the instruction. Result: 6 certified tasks across 6 subsystems and 3 change kinds; the final tests reject all 350 wrong patches; mutation score 1.00; 0 manual edits; 2 rejections logged with gate and reason. Measured difficulty: Haiku and Sonnet each solve 17 of 18 blind attempts (all six easy). The same gates certify 6 jsoncpp (C++) and 4 zod (TypeScript) tasks. Click verification passes with Docker only (54/54 tamper probes blocked); all six packages replay identically from the ledger with no model. Zod replay/verify pending.
 ```
 
 ## Technology Stack being used
@@ -31,11 +31,11 @@ Python 3.12; Harbor 0.25.0 (task format, lint, nop/oracle, separate verifier); D
 
 ## GitHub Public Repository Link
 
-https://github.com/vj-io/crucible
+https://github.com/vj-io/rime
 
 ## Demo Video Link
 
-https://youtu.be/vlEofkAmQ5w (YouTube, unlisted: anyone with the link can watch, no sign-in; 2:49). Same film on the project page: https://vj-io.github.io/crucible/
+https://youtu.be/vlEofkAmQ5w (YouTube, unlisted: anyone with the link can watch, no sign-in; 2:49). Same film on the project page: https://vj-io.github.io/rime/
 
 ## Solution deck
 

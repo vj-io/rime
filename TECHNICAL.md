@@ -1,6 +1,6 @@
-# Crucible: technical explanation
+# Rime: technical explanation
 
-Crucible turns a repository at a pinned commit into Harbor 0.25 feature
+Rime turns a repository at a pinned commit into Harbor 0.25 feature
 tasks, and attacks each task before shipping it. This file explains how, which
 models and tools did what, and what is not proven. Run numbers appear only in
 generated blocks (`python tools/sync_docs.py`); where a block says

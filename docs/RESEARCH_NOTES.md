@@ -26,7 +26,7 @@ What looked rare:
 - wrong implementations tied to named requirements;
 - replay without model access.
 
-Those four are where Crucible puts its effort. The first three bullets above
+Those four are where Rime puts its effort. The first three bullets above
 are the entry fee, not a differentiator. This picture is from a handful of
 READMEs on one day; assume the strongest entries are not public yet.
 
@@ -37,10 +37,10 @@ READMEs on one day; assume the strongest entries are not public yet.
   The guide's `fail_to_pass.json` and `pass_to_pass.json` follow it.
 - **SWE-bench Verified** (2024): a human-checked subset of about 500 tasks,
   made because some original tasks were underspecified or had tests that
-  rejected valid solutions. Crucible's second-solution and traceability
+  rejected valid solutions. Rime's second-solution and traceability
   gates aim at the same two faults.
 - **LiveCodeBench**: problems collected continuously so models cannot have
-  seen them in training. The speaker cited it. Crucible's novelty gate,
+  seen them in training. The speaker cited it. Rime's novelty gate,
   which also searches upstream HEAD, serves the same purpose for generated
   tasks.
 - **SWE-smith**: large-scale synthesis of bug-fix tasks. Bug fixes are out

@@ -1,6 +1,6 @@
 # The repository adapter contract
 
-Everything Crucible knows about one repository lives in one adapter:
+Everything Rime knows about one repository lives in one adapter:
 `crucible/adapters/<name>.py`, a block under `repos:` in
 `config/crucible.yaml`, and, where the shared files do not fit, its own
 templates in `templates/<name>/` and prompts in `prompts/<name>/`. The core

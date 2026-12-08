@@ -5,7 +5,7 @@ new git repository that contains this kit.
 
 ---
 
-You are building **Crucible**, a coding-task factory for the Innodata AI
+You are building **Rime**, a coding-task factory for the Innodata AI
 Hackathon, Track 1. The full specification is in this repository. The
 submission deadline is 6 December 2026, 11:55 PM IST, so prefer a complete,
 reliable pipeline over a clever, partial one.

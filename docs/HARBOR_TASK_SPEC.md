@@ -87,7 +87,7 @@ Harbor 0.25 can run the verifier in the agent's container (`shared`) or in
 its own (`separate`). `harbor lint` flags `shared` by default
 (`shared-verifier`), and new tasks default to `separate`.
 
-Crucible uses **separate**:
+Rime uses **separate**:
 
 - `tests/Dockerfile` builds a pristine copy of the baseline with pinned
   pytest and copies the tests to `/tests`.

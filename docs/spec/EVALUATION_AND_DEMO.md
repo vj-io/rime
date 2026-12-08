@@ -63,7 +63,7 @@ cases.
 
 | Time | On screen | Say |
 | --- | --- | --- |
-| 0:00 | Title; one sentence | "A generated task is only useful if its reward can be trusted. Crucible is a factory that attacks its own tasks before it ships them." |
+| 0:00 | Title; one sentence | "A generated task is only useful if its reward can be trusted. Rime is a factory that attacks its own tasks before it ships them." |
 | 0:15 | `make all`, sped up; the funnel filling | "One command. It reads click at a pinned release, plans eight features that differ on purpose, and writes each as a Harbor task." |
 | 0:45 | A rejected candidate's `reason.json` | "Three were rejected. This one already existed upstream. This one had a test the instruction never mentioned." |
 | 1:05 | A certificate | "Each shipped task carries a certificate. nop is zero, oracle is one, three runs each." |

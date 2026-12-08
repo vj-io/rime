@@ -1,6 +1,6 @@
 # Goal
 
-Build **Crucible**: a reusable, automated factory that turns a repository at
+Build **Rime**: a reusable, automated factory that turns a repository at
 a pinned commit into Harbor 0.25 feature-development tasks, and proves each
 one is solvable, strict and fair before it ships.
 
@@ -31,7 +31,7 @@ replays from one command.
 Most task generators check two things: the tests fail before the solution
 and pass after it. That shows a task is *possible*. It does not show the
 tests reject wrong code, or that the instruction alone is enough to solve
-it. Crucible adds an adversary. For every task, a breaker agent writes
+it. Rime adds an adversary. For every task, a breaker agent writes
 plausible wrong implementations, an ablation step removes one requirement at
 a time, tamper probes try to fake a pass, and a second solver that sees only
 the instruction must produce an independent solution that also scores 1.0.

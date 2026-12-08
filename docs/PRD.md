@@ -26,9 +26,9 @@ The usual check (fails before, passes after) catches none of these.
 - **Training team at a model lab.** Needs rewards an agent cannot game.
 - **Hackathon judge.** Needs to run one command in Docker and see evidence.
 
-## What Crucible does
+## What Rime does
 
-Given a repository, a commit and a count, Crucible:
+Given a repository, a commit and a count, Rime:
 
 1. checks the baseline and builds a reusable image;
 2. plans a set of features that differ from each other on purpose;
@@ -97,7 +97,7 @@ Given a repository, a commit and a count, Crucible:
 
 ## Compliance
 
-| Official rule | How Crucible meets it |
+| Official rule | How Rime meets it |
 | --- | --- |
 | Automated pipeline, not hand-crafted tasks | `make all`; `provenance.human_edits` is empty and checked |
 | Features or behaviour changes, not bug fixes | Scope gate; change kind recorded in `task.toml` |
