@@ -35,7 +35,7 @@ https://github.com/vj-io/rime
 
 ## Demo Video Link
 
-https://vj-io.github.io/rime/rime-demo.mp4 (plays in any browser, no sign-in; 2:49). Same film on the project page: https://vj-io.github.io/rime/
+https://vj-io.github.io/rime/rime-demo.mp4 (plays in any browser, no sign-in; 2:45). Same film on the project page: https://vj-io.github.io/rime/
 
 ## Deploy Link
 
@@ -60,7 +60,7 @@ The official 11-slide template, filled by script, exported as PDF under 5 MB.
 - [x] The deck's architecture slide reads each repository's own
   `evidence/summary.json` (click 6 of 8, zod 4 of 8, jsoncpp 6 of 8) and its
   criteria slide uses the five judging criteria (rebuilt 2026-12-05)
-- [x] Film is 1920x1080, 2:49; the project page serves it as video/mp4
+- [x] Film is 1920x1080, 2:45; the project page serves it as video/mp4
   (HTTP 200, 8 December). On the live grader the one-click demo scored
   0.0, 0.986 and 1.0, each equal to the score recorded when the task shipped.
 - [x] Deck uses the official template, is a PDF, and is under 5 MB (0.68 MB)
